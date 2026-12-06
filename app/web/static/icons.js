@@ -112,7 +112,12 @@
     'kopifund':      { file: 'kopifund' },
     /* T3 Code's own web-app icon (client/icon-512x512.png in the upstream
        release bundle). Raster, no vector original; reads on both themes. */
-    't3code':        { file: 't3code',       ext: 'png' }
+    't3code':        { file: 't3code',       ext: 'png' },
+    /* Oracle's own mark from the oracle repo's brand kit
+       (.brand/svg/mark-color-*-small.svg, the variant for 64 px and under).
+       The light tile gets the version with the thin ink outline (the kit's
+       on-light rule), the dark tile the plain one. */
+    'oracle':        { file: 'oracle', dark: true }
   };
 
   /* Spellings the registry might plausibly use for the same service. */

@@ -70,6 +70,9 @@ mark (`apps/web/public/brand/mark.png`) from the hermes repo,
 `constellations.png` is `app/public/brand/flat/icon-192.png` from the
 private constellations repo (the owner's own mark, used only to identify
 that service), and
+`oracle.svg` and `oracle-dark.svg` are `.brand/svg/mark-color-onlight-small.svg`
+and `.brand/svg/mark-color-small.svg` from the private oracle repo (the
+owner's own mark), with only the `viewBox` cropped to the mark,
 `sources.svg` is the sources repo's own `site/favicon.svg` copied unchanged —
 each service's own artwork, the repo owner's in each case.
 `launcher.svg` is the launcher's own mark (three fused white tiles sliding
